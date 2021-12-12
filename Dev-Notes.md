@@ -1,5 +1,5 @@
-Player (PlayerInworldName)
-         Character (CharacterInworldName)
-                       Avatar (Avatar Data Structure)
+Player (PlayerInworldName)<br>
+         Character (CharacterInworldName)<br>
+                       Avatar (Avatar Data Structure)<br>
 
 
